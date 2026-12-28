@@ -1,0 +1,60 @@
+# QUOTED PASSAGES IN THE HIP-HOP ESSAY
+#
+# Paste each passage from your original article on the empty line under its [name].
+# Original: https://aireus.substack.com/p/hip-hop-ctrling-the-narrative
+#
+# - Keep the [name] lines as they are. Lines that start with # never show.
+# - Line breaks and blank lines show the way you paste them.
+# - The credit and link are already on the page, under each quote.
+# - Leave one empty and the page keeps showing just its link.
+# - To save: Commit changes. The live essay updates a few minutes later.
+
+# 1. Geraldo Rivera's full quote. Empty: the page shows one sentence of it.
+[rivera]
+
+
+# 2. The lyric from "Alright" that Rivera was attacking. It goes inside the sentence, so keep it on one line.
+[alright]
+
+
+# 3. The passage about Anderson's experiments, three paragraphs, starting "One of these experiments"
+[anderson]
+
+
+# 4. AssMilk, the opening lines
+[assmilk]
+
+
+# 5. Radicals, the chorus
+[radicals]
+
+
+# 6. Donald Glover in the New Yorker
+[glover]
+
+
+# 7. Garrido on music therapy
+[garrido]
+
+
+# 8. The Advocate on YoungBoy's lawyers
+[advocate]
+
+
+# 9. The few words quoted inside your sentence about Sue finding his father, between "his father in" and
+#    "in Gatlinburg". Paste only the quoted words, on one line.
+[saloon]
+
+
+# 10. A Boy Named Sue, the lyrics under that paragraph
+[sue]
+
+
+# 11. Dunbar, the first of the two paragraphs, starting "The belief that rap music"
+[dunbar]
+
+
+# 12. Dunbar, the end of the second paragraph, starting "Bonilla-Silva explains".
+#     The start of that paragraph is already in the essay.
+[dunbar2]
+
