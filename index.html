@@ -3,30 +3,31 @@
 <title>Hip-Hop: CTRL'ing the Narrative</title>
 <meta name="claude:search" content="An annotated essay on hip-hop, race and self-expression by Aireus, set in off-white on near-black with a photo collage and album covers beside the text. Readers open footnotes, follow each album to several streaming services, switch a genre label to compare study ratings, and select any passage to annotate it. Also: longread, interactive article.">
 <style>
-@font-face{font-family:"JetBrains Mono";src:url(img/jbm.woff2) format("woff2");font-weight:100 800;font-display:swap}
-@font-face{font-family:"Plus Jakarta Sans";src:url(img/pjs.woff2) format("woff2");font-weight:200 800;font-display:swap}
-@font-face{font-family:"Plus Jakarta Sans";src:url(img/pjsi.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
-:root{color-scheme:dark;--bg:#16161d;--ink:#f8f8f8;--dim:#f8f8f8b8;--line:#f8f8f83d;--hl:#f8f8f82e;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+@font-face{font-family:"Martian Mono";src:url(img/martian.woff2) format("woff2");font-weight:100 800;font-stretch:75% 112.5%;font-display:swap}
+@font-face{font-family:"Atkinson Hyperlegible Next";src:url(img/atkinson.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--dim:#f8f8f8c4;--bg:#16161d;--ink:#f8f8f8;--line:#f8f8f83d;--hl:#f8f8f82e;--mono:"Martian Mono",ui-monospace,Menlo,monospace}
+:root.light{color-scheme:light;--bg:#f8f8f8;--ink:#16161d;--dim:#16161dcc;--line:#16161d4d;--hl:#16161d24}
+em{font-style:normal;font-weight:700}p>em:only-child{font-weight:400}p>em>strong{font-weight:700}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:32px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.7 "Atkinson Hyperlegible Next",system-ui,sans-serif;overflow-x:clip}
 ::selection{background:var(--ink);color:var(--bg)}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 .w{max-width:1180px;margin:auto;padding-inline:max(16px,4vw)}
 header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,60px);align-items:center;padding-block:clamp(20px,4vw,52px)}
 h1,h2,h3,.m,figcaption,button{font-family:var(--mono)}
-h1{font-size:clamp(32px,4.5vw,56px);line-height:1.08;font-weight:800;margin:0 0 22px;letter-spacing:-.045em}
+h1{font-size:clamp(28px,3.7vw,46px);line-height:1.2;font-weight:750;font-stretch:87.5%;margin:0 0 24px;letter-spacing:-.03em}
 h1 span{white-space:nowrap}
-header p{margin:0 0 20px;color:var(--dim);font-size:17px;line-height:1.55}.m{font-size:14px;line-height:1.55}
+header p{margin:0 0 20px;color:var(--dim);font-size:19px;line-height:1.55}.m{font-size:14px;line-height:1.65;font-stretch:87.5%}figcaption,button,.ex{font-stretch:87.5%}
 .col{position:relative}.col img{display:block;width:100%;height:auto}
 .spot{position:absolute;border:0;background:none;padding:0;display:flex;align-items:flex-end;cursor:pointer}
 .spot span{background:var(--bg);color:var(--ink);font-size:14px;font-weight:700;padding:7px 11px}.spot:hover span,.spot:focus-visible span{background:var(--ink);color:var(--bg)}
 main{padding-block:12px 40px}
 .row{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:0 clamp(28px,6vw,88px)}
 .t{grid-column:1}p{margin:0 0 1.35em}hr{border:0;border-top:1px solid var(--line);margin:20px 0 44px;grid-column:1}
-h2{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:8px 0 26px;font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(22px,2.5vw,30px);line-height:1.3;margin:8px 0 26px;font-weight:700;font-stretch:87.5%;letter-spacing:-.02em}
 blockquote{margin:0 0 1.6em;padding:0;font-size:clamp(21px,2.3vw,26px);line-height:1.45;font-weight:600}
-.warn{color:var(--dim);font-style:italic}
+.warn{color:var(--dim)}#theme{position:absolute;top:0;right:0;z-index:7;background:var(--bg);border:0;border-left:1px solid var(--line);border-bottom:1px solid var(--line)}#theme:hover{background:var(--ink)}
 .recs{grid-column:2;display:grid;gap:26px;align-content:start;margin-bottom:34px}
 .recs:has(.rec:nth-child(3)){grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:8px 40px}
 .recs:has(.rec:nth-child(2)):not(:has(.rec:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -45,14 +46,15 @@ sup{line-height:0}mark sup{font:700 12px/0 var(--mono);margin-left:2px}
 mark.me{background:none;box-shadow:inset 0 -2px var(--ink)}mark.me.on,mark.me:hover{background:var(--ink)}
 #note{position:fixed;z-index:9;right:max(16px,calc((100vw - 1180px)/2 + 16px));top:72px;width:370px;max-height:calc(100% - 110px);overflow:auto;background:var(--ink);color:var(--bg);padding:22px 22px 18px;font-size:16px;line-height:1.55}
 #note p{margin:0 0 14px;overflow-wrap:anywhere}#note button{border-color:var(--bg);margin-right:8px}#note button:hover{background:var(--bg);color:var(--ink)}#note :focus-visible{outline-color:var(--bg)}
-#note textarea{width:100%;min-height:110px;font:16px/1.5 inherit;font-family:inherit;padding:10px;border:1px solid var(--bg);background:#fff;color:var(--bg);margin-bottom:10px}
+#note textarea{width:100%;min-height:110px;font:16px/1.5 inherit;font-family:inherit;padding:10px;border:1px solid var(--bg);background:var(--ink);color:var(--bg);margin-bottom:10px}
 #pop{position:absolute;z-index:8;border-color:var(--bg)}[hidden]{display:none!important}
 #mine div{border-top:1px solid var(--line);padding:16px 0}#mine p{margin:0 0 8px}
 footer{border-top:1px solid var(--line);padding:30px 0 60px}
 @media(max-width:1000px){#note{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62%}.row{grid-template-columns:minmax(0,1fr)}.recs,.recs:has(.rec:nth-child(3)){grid-column:1;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;margin:4px 0 36px}.rec:only-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:end}}
-@media(max-width:700px){body{font-size:17px}header .w{grid-template-columns:minmax(0,1fr)}header .col{order:-1;margin-inline:calc(-1*max(16px,4vw))}header .w{padding-top:0}.spot span{font-size:13px;padding:5px 8px}}
+@media(max-width:700px){body{font-size:18px}header .w{grid-template-columns:minmax(0,1fr)}header .col{order:-1;margin-inline:calc(-1*max(16px,4vw))}header .w{padding-top:0}.spot span{font-size:13px;padding:5px 8px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style></head><body>
+<button id="theme">Light</button>
 <header><div class="w"><div><h1>Hip-Hop: <span>CTRL'ing</span> the Narrative</h1>
 <p>A Critical Exploration of Self-Expression, Race, and Systemic Injustice in Hip-Hop Culture — "Has hip-hop done more damage to African-Americans than racism in recent years?"</p>
 <p class="m">Aireus<br>May 02, 2024</p></div>
@@ -125,6 +127,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 60px}
 <script>{
 const $=i=>document.getElementById(i),K='ctrl-narrative-v2';let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch{}
 S.mine??=[];const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+const theme=l=>{document.documentElement.classList.toggle('light',l);$('theme').textContent=l?'Dark':'Light'};theme(!!S.light);$('theme').onclick=()=>{S.light=!S.light;save();theme(S.light)};
 const el=(t,p={},...c)=>{const e=Object.assign(document.createElement(t),p);e.append(...c);return e},btn=(t,f)=>el('button',{textContent:t,onclick:f});
 document.querySelectorAll('.spot').forEach(b=>b.onclick=()=>$(b.dataset.to).scrollIntoView());
 document.querySelectorAll('.alb').forEach(a=>a.onclick=e=>{e.preventDefault();const r=$(a.hash.slice(1));r.scrollIntoView({block:'center'});r.classList.add('lit');setTimeout(()=>r.classList.remove('lit'),1800)});
