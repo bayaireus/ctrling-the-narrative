@@ -1,0 +1,3 @@
+TimelineJS 3.9.13, https://github.com/NUKnightLab/TimelineJS3 (source map comment removed)
+Juxtapose 1.1.6, https://github.com/NUKnightLab/juxtapose (built-in Flickr API key removed; Flickr images are not used)
+Both by Northwestern University Knight Lab, under the Mozilla Public License 2.0, https://www.mozilla.org/MPL/2.0/
